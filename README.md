@@ -50,6 +50,10 @@ while maintaining a simple and intuitive user experience.
 Through the application of UI/UX design principles, the project demonstrates how thoughtful 
 interface design can enhance user interaction and overall satifaction.
 
+## Author
+
+Y.L.Ishwarya
+
 
 
    
